@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="190" viewBox="0 0 640 190" role="img" aria-labelledby="title desc">
+<title id="title">What comes next</title>
+<desc id="desc">Four steps in a row: 0.2.0, faster TeX, in progress; 0.2.x, skip the preamble, an idea to prototype first; 0.3.0, TeX Live 2026, planned; after that, features one by one, in an order set by votes in Discussions.</desc>
+<style>
+	.card { fill: #f6f8fa; stroke: #d1d9e0; }
+	text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+	.t1 { fill: #1f2328; }
+	.t2 { fill: #59636e; }
+	.num { font-variant-numeric: tabular-nums; }
+	.grid { stroke: #d8dee4; stroke-width: 1; }
+	.base { stroke: #8c959f; stroke-width: 1; }
+	.ref { stroke: #59636e; stroke-width: 1.5; }
+	.lead { stroke: #8c959f; stroke-width: 1; fill: none; }
+	.link { stroke: #8c959f; stroke-width: 2; fill: none; }
+	.open { stroke: #8c959f; stroke-width: 2; stroke-dasharray: 4 4; fill: none; }
+	.old { fill: #7d8590; }
+	.new { fill: #2a78d6; }
+	.exp { fill: #dbe9fa; stroke: #2a78d6; stroke-width: 1.5; stroke-dasharray: 4 3; }
+	.dot { fill: #2a78d6; stroke: #f6f8fa; stroke-width: 2; }
+	.todo { fill: #f6f8fa; stroke: #7d8590; stroke-width: 2; }
+	@media (prefers-color-scheme: dark) {
+		.card { fill: #161b22; stroke: #3d444d; }
+		.t1 { fill: #f0f6fc; }
+		.t2 { fill: #9198a1; }
+		.grid { stroke: #262c34; }
+		.base { stroke: #59636e; }
+		.ref { stroke: #9198a1; }
+		.lead { stroke: #59636e; }
+		.link { stroke: #59636e; }
+		.open { stroke: #59636e; }
+		.old { fill: #6e7681; }
+		.new { fill: #3987e5; }
+		.exp { fill: #172a45; stroke: #3987e5; }
+		.dot { fill: #3987e5; stroke: #161b22; }
+		.todo { fill: #161b22; stroke: #6e7681; }
+	}
+</style>
+<rect x="0.5" y="0.5" width="639" height="189" rx="10" class="card"/>
+<text x="24" y="38" class="t1" font-size="18" font-weight="600">What comes next</text>
+<text x="24" y="61" class="t2" font-size="14">In this order. No dates: each one comes out when it is done.</text>
+<line x1="43" y1="92" x2="169" y2="92" class="link"/>
+<circle cx="32" cy="92" r="7" class="dot"/>
+<text x="24" y="126" class="t1" font-size="15" font-weight="600">0.2.0</text>
+<text x="24" y="147" class="t1" font-size="14">Faster TeX</text>
+<text x="24" y="167" class="t2" font-size="13">in progress</text>
+<line x1="191" y1="92" x2="317" y2="92" class="link"/>
+<circle cx="180" cy="92" r="7" class="todo"/>
+<text x="172" y="126" class="t1" font-size="15" font-weight="600">0.2.x</text>
+<text x="172" y="147" class="t1" font-size="14">Skip the preamble</text>
+<text x="172" y="167" class="t2" font-size="13">idea, prototype first</text>
+<line x1="339" y1="92" x2="465" y2="92" class="open"/>
+<circle cx="328" cy="92" r="7" class="todo"/>
+<text x="320" y="126" class="t1" font-size="15" font-weight="600">0.3.0</text>
+<text x="320" y="147" class="t1" font-size="14">TeX Live 2026</text>
+<text x="320" y="167" class="t2" font-size="13">planned</text>
+<circle cx="476" cy="92" r="7" class="todo"/>
+<text x="468" y="126" class="t1" font-size="15" font-weight="600">After that</text>
+<text x="468" y="147" class="t1" font-size="14">Features, one by one</text>
+<text x="468" y="167" class="t2" font-size="13">by votes in Ideas</text>
+</svg>
