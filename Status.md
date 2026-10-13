@@ -13,7 +13,7 @@ The first four releases came out within two days of each other. 0.1.1 to 0.1.3 w
 | Android | Not tried yet. A report either way is welcome, in [Q&A](https://github.com/JackVinati/tikzjax-next/discussions/categories/q-a) or as an issue. |
 | Obsidian | 1.7.2 or later, on every platform. |
 
-On an iPhone I have confirmed that it loads and renders. I have not yet tried it under load: a note with twenty diagrams that are not cached yet, or exporting a PDF on the phone. 0.1.5 changed what happens when you switch away from the app halfway through a compile (the diagram now finishes when you come back), but I have not checked that on a phone either. If something gives out on a phone, it is probably one of those, and an issue with the device and the iOS version helps more than anything else. The [README](https://github.com/JackVinati/tikzjax-next#questions) explains how to get the console output from an iPhone with Safari on a Mac.
+On an iPhone I have confirmed that it loads and renders, and that 0.1.5's change for switching away from the app halfway through a compile works: the diagram finishes when you come back, instead of failing with a timeout. I have not yet tried it under load: a note with twenty diagrams that are not cached yet, or exporting a PDF on the phone. If something gives out on a phone, it is probably one of those, and an issue with the device and the iOS version helps more than anything else. The [README](https://github.com/JackVinati/tikzjax-next#questions) explains how to get the console output from an iPhone with Safari on a Mac.
 
 ## What it can draw
 
