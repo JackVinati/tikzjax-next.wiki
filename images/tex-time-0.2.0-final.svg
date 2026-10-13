@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="862" viewBox="0 0 640 862" role="img" aria-labelledby="title desc">
+<title id="title">TeX time per test diagram, 0.1.5 and 0.2.0</title>
+<desc id="desc">Paired horizontal bars for 26 test diagrams, slowest first, a grey bar for 0.1.5 and a blue bar for 0.2.0. In every row the 0.2.0 bar is 37 to 48 percent shorter than the 0.1.5 bar. All 26 together: 4,612 ms on 0.1.5, 2,539 ms on 0.2.0.</desc>
+<style>
+	.card { fill: #f6f8fa; stroke: #d1d9e0; }
+	text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+	.t1 { fill: #1f2328; }
+	.t2 { fill: #59636e; }
+	.num { font-variant-numeric: tabular-nums; }
+	.grid { stroke: #d8dee4; stroke-width: 1; }
+	.base { stroke: #8c959f; stroke-width: 1; }
+	.ref { stroke: #59636e; stroke-width: 1.5; }
+	.lead { stroke: #8c959f; stroke-width: 1; fill: none; }
+	.link { stroke: #8c959f; stroke-width: 2; fill: none; }
+	.open { stroke: #8c959f; stroke-width: 2; stroke-dasharray: 4 4; fill: none; }
+	.old { fill: #7d8590; }
+	.new { fill: #2a78d6; }
+	.exp { fill: #dbe9fa; stroke: #2a78d6; stroke-width: 1.5; stroke-dasharray: 4 3; }
+	.dot { fill: #2a78d6; stroke: #f6f8fa; stroke-width: 2; }
+	.todo { fill: #f6f8fa; stroke: #7d8590; stroke-width: 2; }
+	@media (prefers-color-scheme: dark) {
+		.card { fill: #161b22; stroke: #3d444d; }
+		.t1 { fill: #f0f6fc; }
+		.t2 { fill: #9198a1; }
+		.grid { stroke: #262c34; }
+		.base { stroke: #59636e; }
+		.ref { stroke: #9198a1; }
+		.lead { stroke: #59636e; }
+		.link { stroke: #59636e; }
+		.open { stroke: #59636e; }
+		.old { fill: #6e7681; }
+		.new { fill: #3987e5; }
+		.exp { fill: #172a45; stroke: #3987e5; }
+		.dot { fill: #3987e5; stroke: #161b22; }
+		.todo { fill: #161b22; stroke: #6e7681; }
+	}
+</style>
+<rect x="0.5" y="0.5" width="639" height="861" rx="10" class="card"/>
+<text x="24" y="38" class="t1" font-size="18" font-weight="600">TeX time per test diagram</text>
+<text x="24" y="61" class="t2" font-size="14">Milliseconds. Shorter is better.</text>
+<rect x="24" y="80" width="14" height="11" rx="2" class="old"/>
+<text x="44" y="90" class="t2" font-size="14">0.1.5</text>
+<rect x="99" y="80" width="14" height="11" rx="2" class="new"/>
+<text x="119" y="90" class="t2" font-size="14">0.2.0</text>
+<line x1="166.2" y1="124" x2="166.2" y2="770" class="base"/>
+<text x="166.2" y="787" class="t2 num" font-size="13" text-anchor="middle">0</text>
+<line x1="243.6" y1="124" x2="243.6" y2="770" class="grid"/>
+<text x="243.6" y="787" class="t2 num" font-size="13" text-anchor="middle">200</text>
+<line x1="321" y1="124" x2="321" y2="770" class="grid"/>
+<text x="321" y="787" class="t2 num" font-size="13" text-anchor="middle">400</text>
+<line x1="398.5" y1="124" x2="398.5" y2="770" class="grid"/>
+<text x="398.5" y="787" class="t2 num" font-size="13" text-anchor="middle">600</text>
+<line x1="475.9" y1="124" x2="475.9" y2="770" class="grid"/>
+<text x="475.9" y="787" class="t2 num" font-size="13" text-anchor="middle">800</text>
+<text x="154.2" y="138" class="t1" font-size="14" text-anchor="end">feynhand</text>
+<path class="old" d="M166.2 126H460.5A3 3 0 0 1 463.5 129V131A3 3 0 0 1 460.5 134H166.2Z"/>
+<path class="new" d="M166.2 136H317.7A3 3 0 0 1 320.7 139V141A3 3 0 0 1 317.7 144H166.2Z"/>
+<text x="563" y="138" class="t2 num" font-size="14" text-anchor="end">768 → 399</text>
+<text x="616" y="138" class="t2 num" font-size="14" text-anchor="end">−48%</text>
+<text x="154.2" y="163" class="t1" font-size="14" text-anchor="end">circuitikz</text>
+<path class="old" d="M166.2 151H415.6A3 3 0 0 1 418.6 154V156A3 3 0 0 1 415.6 159H166.2Z"/>
+<path class="new" d="M166.2 161H298.3A3 3 0 0 1 301.3 164V166A3 3 0 0 1 298.3 169H166.2Z"/>
+<text x="563" y="163" class="t2 num" font-size="14" text-anchor="end">652 → 349</text>
+<text x="616" y="163" class="t2 num" font-size="14" text-anchor="end">−46%</text>
+<text x="154.2" y="188" class="t1" font-size="14" text-anchor="end">pgfplots-axis</text>
+<path class="old" d="M166.2 176H404A3 3 0 0 1 407 179V181A3 3 0 0 1 404 184H166.2Z"/>
+<path class="new" d="M166.2 186H292.9A3 3 0 0 1 295.9 189V191A3 3 0 0 1 292.9 194H166.2Z"/>
+<text x="563" y="188" class="t2 num" font-size="14" text-anchor="end">622 → 335</text>
+<text x="616" y="188" class="t2 num" font-size="14" text-anchor="end">−46%</text>
+<text x="154.2" y="213" class="t1" font-size="14" text-anchor="end">pgfplots-fillbetween</text>
+<path class="old" d="M166.2 201H400.5A3 3 0 0 1 403.5 204V206A3 3 0 0 1 400.5 209H166.2Z"/>
+<path class="new" d="M166.2 211H291.7A3 3 0 0 1 294.7 214V216A3 3 0 0 1 291.7 219H166.2Z"/>
+<text x="563" y="213" class="t2 num" font-size="14" text-anchor="end">613 → 332</text>
+<text x="616" y="213" class="t2 num" font-size="14" text-anchor="end">−46%</text>
+<text x="154.2" y="238" class="t1" font-size="14" text-anchor="end">forest</text>
+<path class="old" d="M166.2 226H382.3A3 3 0 0 1 385.3 229V231A3 3 0 0 1 382.3 234H166.2Z"/>
+<path class="new" d="M166.2 236H284A3 3 0 0 1 287 239V241A3 3 0 0 1 284 244H166.2Z"/>
+<text x="563" y="238" class="t2 num" font-size="14" text-anchor="end">566 → 312</text>
+<text x="616" y="238" class="t2 num" font-size="14" text-anchor="end">−45%</text>
+<text x="154.2" y="263" class="t1" font-size="14" text-anchor="end">siunitx</text>
+<path class="old" d="M166.2 251H260.4A3 3 0 0 1 263.4 254V256A3 3 0 0 1 260.4 259H166.2Z"/>
+<path class="new" d="M166.2 261H218.6A3 3 0 0 1 221.6 264V266A3 3 0 0 1 218.6 269H166.2Z"/>
+<text x="563" y="263" class="t2 num" font-size="14" text-anchor="end">251 → 143</text>
+<text x="616" y="263" class="t2 num" font-size="14" text-anchor="end">−43%</text>
+<text x="154.2" y="288" class="t1" font-size="14" text-anchor="end">tikz-cd</text>
+<path class="old" d="M166.2 276H243.7A3 3 0 0 1 246.7 279V281A3 3 0 0 1 243.7 284H166.2Z"/>
+<path class="new" d="M166.2 286H208.9A3 3 0 0 1 211.9 289V291A3 3 0 0 1 208.9 294H166.2Z"/>
+<text x="563" y="288" class="t2 num" font-size="14" text-anchor="end">208 → 118</text>
+<text x="616" y="288" class="t2 num" font-size="14" text-anchor="end">−44%</text>
+<text x="154.2" y="313" class="t1" font-size="14" text-anchor="end">chemfig</text>
+<path class="old" d="M166.2 301H212.7A3 3 0 0 1 215.7 304V306A3 3 0 0 1 212.7 309H166.2Z"/>
+<path class="new" d="M166.2 311H190.7A3 3 0 0 1 193.7 314V316A3 3 0 0 1 190.7 319H166.2Z"/>
+<text x="563" y="313" class="t2 num" font-size="14" text-anchor="end">128 → 71</text>
+<text x="616" y="313" class="t2 num" font-size="14" text-anchor="end">−45%</text>
+<text x="154.2" y="338" class="t1" font-size="14" text-anchor="end">mathtools</text>
+<path class="old" d="M166.2 326H197.7A3 3 0 0 1 200.7 329V331A3 3 0 0 1 197.7 334H166.2Z"/>
+<path class="new" d="M166.2 336H183.7A3 3 0 0 1 186.7 339V341A3 3 0 0 1 183.7 344H166.2Z"/>
+<text x="563" y="338" class="t2 num" font-size="14" text-anchor="end">89 → 53</text>
+<text x="616" y="338" class="t2 num" font-size="14" text-anchor="end">−40%</text>
+<text x="154.2" y="363" class="t1" font-size="14" text-anchor="end">arrows-meta</text>
+<path class="old" d="M166.2 351H194.6A3 3 0 0 1 197.6 354V356A3 3 0 0 1 194.6 359H166.2Z"/>
+<path class="new" d="M166.2 361H181A3 3 0 0 1 184 364V366A3 3 0 0 1 181 369H166.2Z"/>
+<text x="563" y="363" class="t2 num" font-size="14" text-anchor="end">81 → 46</text>
+<text x="616" y="363" class="t2 num" font-size="14" text-anchor="end">−43%</text>
+<text x="154.2" y="388" class="t1" font-size="14" text-anchor="end">patterns</text>
+<path class="old" d="M166.2 376H193.8A3 3 0 0 1 196.8 379V381A3 3 0 0 1 193.8 384H166.2Z"/>
+<path class="new" d="M166.2 386H181.4A3 3 0 0 1 184.4 389V391A3 3 0 0 1 181.4 394H166.2Z"/>
+<text x="563" y="388" class="t2 num" font-size="14" text-anchor="end">79 → 47</text>
+<text x="616" y="388" class="t2 num" font-size="14" text-anchor="end">−41%</text>
+<text x="154.2" y="413" class="t1" font-size="14" text-anchor="end">ts1-currency</text>
+<path class="old" d="M166.2 401H181.8A3 3 0 0 1 184.8 404V406A3 3 0 0 1 181.8 409H166.2Z"/>
+<path class="new" d="M166.2 411H174.8A3 3 0 0 1 177.8 414V416A3 3 0 0 1 174.8 419H166.2Z"/>
+<text x="563" y="413" class="t2 num" font-size="14" text-anchor="end">48 → 30</text>
+<text x="616" y="413" class="t2 num" font-size="14" text-anchor="end">−39%</text>
+<text x="154.2" y="438" class="t1" font-size="14" text-anchor="end">ts1-symbols</text>
+<path class="old" d="M166.2 426H180.2A3 3 0 0 1 183.2 429V431A3 3 0 0 1 180.2 434H166.2Z"/>
+<path class="new" d="M166.2 436H173.3A3 3 0 0 1 176.3 439V441A3 3 0 0 1 173.3 444H166.2Z"/>
+<text x="563" y="438" class="t2 num" font-size="14" text-anchor="end">44 → 26</text>
+<text x="616" y="438" class="t2 num" font-size="14" text-anchor="end">−41%</text>
+<text x="154.2" y="463" class="t1" font-size="14" text-anchor="end">dieresis</text>
+<path class="old" d="M166.2 451H179.8A3 3 0 0 1 182.8 454V456A3 3 0 0 1 179.8 459H166.2Z"/>
+<path class="new" d="M166.2 461H172.5A3 3 0 0 1 175.5 464V466A3 3 0 0 1 172.5 469H166.2Z"/>
+<text x="563" y="463" class="t2 num" font-size="14" text-anchor="end">43 → 24</text>
+<text x="616" y="463" class="t2 num" font-size="14" text-anchor="end">−43%</text>
+<text x="154.2" y="488" class="t1" font-size="14" text-anchor="end">ts1-small-caps</text>
+<path class="old" d="M166.2 476H179.5A3 3 0 0 1 182.5 479V481A3 3 0 0 1 179.5 484H166.2Z"/>
+<path class="new" d="M166.2 486H172.9A3 3 0 0 1 175.9 489V491A3 3 0 0 1 172.9 494H166.2Z"/>
+<text x="563" y="488" class="t2 num" font-size="14" text-anchor="end">42 → 25</text>
+<text x="616" y="488" class="t2 num" font-size="14" text-anchor="end">−39%</text>
+<text x="154.2" y="513" class="t1" font-size="14" text-anchor="end">shading</text>
+<path class="old" d="M166.2 501H179.1A3 3 0 0 1 182.1 504V506A3 3 0 0 1 179.1 509H166.2Z"/>
+<path class="new" d="M166.2 511H172.5A3 3 0 0 1 175.5 514V516A3 3 0 0 1 172.5 519H166.2Z"/>
+<text x="563" y="513" class="t2 num" font-size="14" text-anchor="end">41 → 24</text>
+<text x="616" y="513" class="t2 num" font-size="14" text-anchor="end">−41%</text>
+<text x="154.2" y="538" class="t1" font-size="14" text-anchor="end">xparse</text>
+<path class="old" d="M166.2 526H177.9A3 3 0 0 1 180.9 529V531A3 3 0 0 1 177.9 534H166.2Z"/>
+<path class="new" d="M166.2 536H172.1A3 3 0 0 1 175.1 539V541A3 3 0 0 1 172.1 544H166.2Z"/>
+<text x="563" y="538" class="t2 num" font-size="14" text-anchor="end">38 → 23</text>
+<text x="616" y="538" class="t2 num" font-size="14" text-anchor="end">−38%</text>
+<text x="154.2" y="563" class="t1" font-size="14" text-anchor="end">l-stroke</text>
+<path class="old" d="M166.2 551H177.5A3 3 0 0 1 180.5 554V556A3 3 0 0 1 177.5 559H166.2Z"/>
+<path class="new" d="M166.2 561H171.7A3 3 0 0 1 174.7 564V566A3 3 0 0 1 171.7 569H166.2Z"/>
+<text x="563" y="563" class="t2 num" font-size="14" text-anchor="end">37 → 22</text>
+<text x="616" y="563" class="t2 num" font-size="14" text-anchor="end">−40%</text>
+<text x="154.2" y="588" class="t1" font-size="14" text-anchor="end">rule-frac</text>
+<path class="old" d="M166.2 576H177.1A3 3 0 0 1 180.1 579V581A3 3 0 0 1 177.1 584H166.2Z"/>
+<path class="new" d="M166.2 586H171.7A3 3 0 0 1 174.7 589V591A3 3 0 0 1 171.7 594H166.2Z"/>
+<text x="563" y="588" class="t2 num" font-size="14" text-anchor="end">36 → 22</text>
+<text x="616" y="588" class="t2 num" font-size="14" text-anchor="end">−39%</text>
+<text x="154.2" y="613" class="t1" font-size="14" text-anchor="end">mathfrak</text>
+<path class="old" d="M166.2 601H176.7A3 3 0 0 1 179.7 604V606A3 3 0 0 1 176.7 609H166.2Z"/>
+<path class="new" d="M166.2 611H171.3A3 3 0 0 1 174.3 614V616A3 3 0 0 1 171.3 619H166.2Z"/>
+<text x="563" y="613" class="t2 num" font-size="14" text-anchor="end">35 → 21</text>
+<text x="616" y="613" class="t2 num" font-size="14" text-anchor="end">−40%</text>
+<text x="154.2" y="638" class="t1" font-size="14" text-anchor="end">mathscr</text>
+<path class="old" d="M166.2 626H176.7A3 3 0 0 1 179.7 629V631A3 3 0 0 1 176.7 634H166.2Z"/>
+<path class="new" d="M166.2 636H171.3A3 3 0 0 1 174.3 639V641A3 3 0 0 1 171.3 644H166.2Z"/>
+<text x="563" y="638" class="t2 num" font-size="14" text-anchor="end">35 → 21</text>
+<text x="616" y="638" class="t2 num" font-size="14" text-anchor="end">−39%</text>
+<text x="154.2" y="663" class="t1" font-size="14" text-anchor="end">expl3</text>
+<path class="old" d="M166.2 651H176.4A3 3 0 0 1 179.4 654V656A3 3 0 0 1 176.4 659H166.2Z"/>
+<path class="new" d="M166.2 661H171.3A3 3 0 0 1 174.3 664V666A3 3 0 0 1 171.3 669H166.2Z"/>
+<text x="563" y="663" class="t2 num" font-size="14" text-anchor="end">34 → 21</text>
+<text x="616" y="663" class="t2 num" font-size="14" text-anchor="end">−38%</text>
+<text x="154.2" y="688" class="t1" font-size="14" text-anchor="end">basic</text>
+<path class="old" d="M166.2 676H176A3 3 0 0 1 179 679V681A3 3 0 0 1 176 684H166.2Z"/>
+<path class="new" d="M166.2 686H170.9A3 3 0 0 1 173.9 689V691A3 3 0 0 1 170.9 694H166.2Z"/>
+<text x="563" y="688" class="t2 num" font-size="14" text-anchor="end">33 → 20</text>
+<text x="616" y="688" class="t2 num" font-size="14" text-anchor="end">−41%</text>
+<text x="154.2" y="713" class="t1" font-size="14" text-anchor="end">white-fill</text>
+<path class="old" d="M166.2 701H175.6A3 3 0 0 1 178.6 704V706A3 3 0 0 1 175.6 709H166.2Z"/>
+<path class="new" d="M166.2 711H170.6A3 3 0 0 1 173.6 714V716A3 3 0 0 1 170.6 719H166.2Z"/>
+<text x="563" y="713" class="t2 num" font-size="14" text-anchor="end">32 → 19</text>
+<text x="616" y="713" class="t2 num" font-size="14" text-anchor="end">−40%</text>
+<text x="154.2" y="738" class="t1" font-size="14" text-anchor="end">omega-otimes</text>
+<path class="old" d="M166.2 726H174.8A3 3 0 0 1 177.8 729V731A3 3 0 0 1 174.8 734H166.2Z"/>
+<path class="new" d="M166.2 736H170.6A3 3 0 0 1 173.6 739V741A3 3 0 0 1 170.6 744H166.2Z"/>
+<text x="563" y="738" class="t2 num" font-size="14" text-anchor="end">30 → 19</text>
+<text x="616" y="738" class="t2 num" font-size="14" text-anchor="end">−38%</text>
+<text x="154.2" y="763" class="t1" font-size="14" text-anchor="end">broken</text>
+<path class="old" d="M166.2 751H173.3A3 3 0 0 1 176.3 754V756A3 3 0 0 1 173.3 759H166.2Z"/>
+<path class="new" d="M166.2 761H169.4A3 3 0 0 1 172.4 764V766A3 3 0 0 1 169.4 769H166.2Z"/>
+<text x="563" y="763" class="t2 num" font-size="14" text-anchor="end">26 → 16</text>
+<text x="616" y="763" class="t2 num" font-size="14" text-anchor="end">−37%</text>
+<text x="24" y="818" class="t1 num" font-size="14" font-weight="600">All 26 together: 4,612 ms → 2,539 ms (−45%)</text>
+<text x="24" y="842" class="t2" font-size="13">Desktop: Node 22 (V8) on Windows, best of 5 runs. Not measured on a phone.</text>
+</svg>
