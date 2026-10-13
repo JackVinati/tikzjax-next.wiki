@@ -1,6 +1,6 @@
 TikZJax Next is an Obsidian plugin that draws TikZ and LaTeX diagrams in your notes. You write the code in a `tikz` code block and the note shows the picture. TeX runs inside the plugin, compiled to WebAssembly, so there is nothing else to install and nothing leaves your device. It works offline, on desktop, iPhone and iPad.
 
-<img src="images/examples.png" width="640" alt="Three diagrams on a white card: a circuit with a resistor, a capacitor, an inductor and a battery; a pgfplots axis with a parabola and a straight line; a commutative square from tikz-cd">
+<img src="https://github.com/JackVinati/tikzjax-next/wiki/images/examples.png" width="640" alt="Three diagrams on a white card: a circuit with a resistor, a capacitor, an inductor and a battery; a pgfplots axis with a parabola and a straight line; a commutative square from tikz-cd">
 
 Three of the repository's test diagrams, as the plugin's own engine draws them.
 
