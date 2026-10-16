@@ -1,12 +1,12 @@
-The current version is **0.2.1**, released on 15 October 2026, which shortens the wait before a new diagram appears and draws labels in Chinese, Greek, Cyrillic and other scripts. What changed in it, and in every release before it, is in the [changelog](https://github.com/JackVinati/tikzjax-next/blob/main/CHANGELOG.md).
+The current version is **0.2.2**, released on 16 October 2026. It puts the plugin's settings in Obsidian's settings search and changes nothing in how diagrams draw. 0.2.1, the day before, shortened the wait before a new diagram appears and brought labels in Chinese, Greek, Cyrillic and other scripts. What changed in it, and in every release before it, is in the [changelog](https://github.com/JackVinati/tikzjax-next/blob/main/CHANGELOG.md).
 
 <div align="center">
 
-![A timeline from 1 September to 15 October 2026: four dots in the first two days, then one dot on 12 October, two on 13 October and one on 15 October](images/release-timeline-0.2.1.svg)
+![A timeline from 1 September to 16 October 2026: four dots in the first two days, then one dot on 12 October, two on 13 October, one on 15 October and one on 16 October](images/release-timeline-0.2.2.svg)
 
 </div>
 
-The first four releases came out within two days of each other. 0.1.1 to 0.1.3 were about getting the plugin to load and install on iPhone and to build cleanly for the community store. I submitted it to the store on 1 September, and 0.1.3 passed the store's automated review. Then there was no release for six weeks. 0.1.4 and 0.1.5 are the first rounds of fixes since. 0.2.0 came out the same day as 0.1.5 and rebuilt the TeX engine. 0.2.1 came out on 15 October, after six betas through BRAT. The figures, and what comes next, are on the [[Roadmap]].
+The first four releases came out within two days of each other. 0.1.1 to 0.1.3 were about getting the plugin to load and install on iPhone and to build cleanly for the community store. I submitted it to the store on 1 September, and 0.1.3 passed the store's automated review. Then there was no release for six weeks. 0.1.4 and 0.1.5 are the first rounds of fixes since. 0.2.0 came out the same day as 0.1.5 and rebuilt the TeX engine. 0.2.1 came out on 15 October, after six betas through BRAT. The store's automated review of 0.2.1 did not complete, and until a release's review does, the store leaves the plugin out of its list; 0.2.2 followed the next day, a new release for it to review, with the changes its warnings asked for. The figures, and what comes next, are on the [[Roadmap]].
 
 ## Where it runs
 
