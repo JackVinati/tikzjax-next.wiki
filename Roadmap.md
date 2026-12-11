@@ -2,7 +2,7 @@ This is the order I plan to work in. There are no dates. Every version goes thro
 
 <div align="center">
 
-![Four steps in a row: 0.2.0, faster TeX, released on 13 October 2026; 0.2.1, shorter waits for new diagrams, this release; 0.3.0, TeX Live 2026, planned; then features one by one](images/roadmap-0.2.1-released.svg)
+![Four steps down a vertical line: 0.1.0 to 0.2.0, released; 0.2.1 to 0.2.7, faster new diagrams, Unicode labels and fixes, released; 0.3.0, TeX Live 2026 and a smaller main.js, this release; then features one at a time, chosen in Discussions](https://raw.githubusercontent.com/JackVinati/tikzjax-next/main/docs/images/roadmap-0.3.0.svg)
 
 </div>
 
@@ -34,9 +34,7 @@ Grey is 0.2.0, blue is 0.2.1 compiling the diagram from the start, and green is 
 
 The same runs, medians in Chromium, and the wait, which is the plugin's setting rather than a measurement; 0.2.1 keeps it only for a note you are typing in. The first diagram after the engine starts takes a few milliseconds longer than in 0.2.0, because it saves its preamble for the diagrams after it. Added up, the first new diagram of a session spent about 500 ms on these three in 0.2.0 and about 100 ms in 0.2.1, before the plugin's SVG pipeline and drawing it in the note, which this harness does not include. After it, a small diagram with the same preamble takes 7 ms instead of 24, because it starts from the saved preamble, and 14 with saved preambles off; the harness timed the same diagram drawn a second time.
 
-On my iPhone 16 Pro, on iOS 27.0.1 with Obsidian 1.14.5, 0.2.0's engine started in 134 ms, and small diagrams took 15 to 40 ms of TeX after the 500 ms wait; circuitikz took 268 to 276 ms of TeX, pgfplots 244 to 275 and pgfplotstable 233, read off the diagnostics view on 14 October 2026. I will add 0.2.1's figures from the same phone here once I have read them off it the same way.
-
-<!-- IPHONE-FIGURES: 0.2.1 on the maintainer's iPhone. Once the README's phone charts exist (docs/images/new-diagram-iphone-0.2.1.svg and docs/images/tex-time-iphone-0.2.1.svg, drawn by scripts/readme-charts.mjs once its IPHONE-FIGURES entries are filled in), copy them into images/ here under the same names, add them after this paragraph, and replace "I will add 0.2.1's figures ..." with the figures, the device, the iOS and Obsidian versions and the date. On [[Status]], add the build that was read to "0.2.1's betas, from beta.2 to beta.4". -->
+On my iPhone 16 Pro, on iOS 27.0.1 with Obsidian 1.14.5, 0.2.0's engine started in 134 ms, and small diagrams took 15 to 40 ms of TeX after the 500 ms wait; circuitikz took 268 to 276 ms of TeX, pgfplots 244 to 275 and pgfplotstable 233, read off the diagnostics view on 14 October 2026. With 0.2.7, on the same phone with Obsidian 1.15.1 on 11 December 2026, the engine started in 54 ms, and from a saved preamble a small diagram took 4 ms of TeX, circuitikz 60, pgfplots 71 and pgfplotstable 36, with no wait.
 
 ### Why saved preambles
 
@@ -152,13 +150,15 @@ TeX's time only. The changes were computed from the unrounded times, so they can
 
 After updating to 0.2.0, each diagram compiles once more the first time it is shown, as after every engine change. Diagrams that rendered before come out the same, byte for byte, apart from the fixes above.
 
-## 0.3.0: TeX Live 2026 (planned)
+## 0.3.0: TeX Live 2026 (released 11 December 2026)
 
-The packages inside the engine are TeX Live 2023's. TeX Live 2026 brings pgf 3.1.12, pgfplots 1.18.3, circuitikz 1.8.7, chemfig 1.82 and siunitx 3.6.4. In a diagram that means new circuitikz components, chemfig's `\hreac`, and three years of fixes.
+Every library in the plugin is up to date. The packages inside the engine were TeX Live 2023's, and are now the ones TeX Live 2026 had on 9 December 2026: LaTeX of November 2026, pgf 3.1.12, pgfplots 1.18.3, circuitikz 1.8.7, chemfig 1.84, siunitx 3.6.8. In a diagram that means new circuitikz components, chemfig's `\hreac`, and three years of fixes, among them an xor gate that draws all its inputs and an `svg.path` that reads an icon from Inkscape right.
 
-`main.js` should also shrink, from about 12.2 MB to about 8.3 MB, because the newer LaTeX's memory image compresses to half the size. That is an estimate from a test build, not a release. TeX itself will not get faster. In my tests, on the engine before 0.2.0, the total was a few percent slower, and small diagrams were 10 to 20 ms slower each. The larger hash table from 0.2.0 wins back most of the total, but not the cost on small diagrams.
+I drew 5,665 examples from the packages' own manuals with the old engine and the new one. Every one of the 4,031 that drew without an error still does, 128 more do now, and those of pgf come out the same, byte for byte. Only the diagrams with something the new packages draw differently are compiled again after the update.
 
-It had to wait for 0.2.0. pgf 3.1.12 checks whether files exist through LaTeX's `\IfFileExists`, which needs the `\filesize` fix that 0.2.0 made; without it, `arrows.meta` silently fails to load. In the test build, with that fix simulated, 20 of the 21 test diagrams that existed then came out identical, and one, a circuitikz resistor, moved slightly. I will look at every difference before it ships, and the TeX Live snapshot will be pinned to a date so that the build stays reproducible. The newer LaTeX also has to keep the point where 0.2.1 saves a preamble, and every test diagram drawn from a saved preamble has to come out byte for byte as one drawn from the start, as it does now.
+- **`main.js` is 4.8 MB**, where it was 10.4 MB, so Obsidian Sync Standard can copy the plugin to your other devices. [[How it works]] says how it is packed.
+- **The engine starts in 33 ms** where 0.2.7's took 48, in Chromium on my desktop, and on my iPhone in 39 where it took 54. Without JavaScript's JIT, which iOS Lockdown Mode turns off, it starts later: 70 ms on the desktop, where it took 54. The first diagram with a given preamble takes up to 4 ms more if it is small, and up to 12% more if it loads packages; the ones after it take about as long as before. The README has [the table](https://github.com/JackVinati/tikzjax-next#030).
+- **Finalize** works for a diagram with `%%` in its TeX, and a finalized diagram no longer shows twice in Live Preview.
 
 ## After that, one at a time
 
