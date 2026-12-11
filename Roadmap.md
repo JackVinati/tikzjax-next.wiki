@@ -2,7 +2,7 @@ This is the order I plan to work in. There are no dates. Every version goes thro
 
 <div align="center">
 
-![Four steps down a vertical line: 0.1.0 to 0.2.0, released; 0.2.1 to 0.2.7, faster new diagrams, Unicode labels and fixes, released; 0.3.0, TeX Live 2026 and a smaller main.js, this release; then features one at a time, chosen in Discussions](https://raw.githubusercontent.com/JackVinati/tikzjax-next/main/docs/images/roadmap-0.3.0.svg)
+![Five steps down a vertical line: 0.1.0 to 0.2.0, released; 0.2.1 to 0.2.7, faster new diagrams, Unicode labels and fixes, released; 0.3.0, TeX Live 2026 and a smaller main.js, released; 0.4.0, whole reaction schemes, patterns, \mathfrak and \mathscr, this release; then features one at a time, chosen in Discussions](https://raw.githubusercontent.com/JackVinati/tikzjax-next/main/docs/images/roadmap-0.4.0.svg)
 
 </div>
 
@@ -160,6 +160,22 @@ I drew 5,665 examples from the packages' own manuals with the old engine and the
 - **The engine starts in 33 ms** where 0.2.7's took 48, in Chromium on my desktop, and on my iPhone in 39 where it took 54. Without JavaScript's JIT, which iOS Lockdown Mode turns off, it starts later: 70 ms on the desktop, where it took 54. The first diagram with a given preamble takes up to 4 ms more if it is small, and up to 12% more if it loads packages; the ones after it take about as long as before. The README has [the table](https://github.com/JackVinati/tikzjax-next#030).
 - **Finalize** works for a diagram with `%%` in its TeX, and a finalized diagram no longer shows twice in Live Preview.
 
+## 0.4.0: what was missing from the picture (released 11 December 2026)
+
+Some diagrams came out with pieces missing, and the list of what does not work said why. For chemfig's reaction schemes it was wrong: the bonds were there, drawn in no colour, as every line of a picture inside a picture was. That was more than chemfig.
+
+<div align="center">
+
+![The same three diagrams drawn by 0.3.0 and by 0.4.0: a reaction without and with its benzene rings, a tree of numbers without and with a frame round each, a bar chart without and with its hatching, the caps of its error bars and the samples in its legend](https://raw.githubusercontent.com/JackVinati/tikzjax-next/main/docs/images/before-after-0.4.0.png)
+
+</div>
+
+- **A picture inside a picture has its lines**: the bonds in a `\schemestart`, `for tree={draw}` in a `forest`, `nodes={draw}` in a matrix or a `tikzcd`, a `tikzcd` in a node, the caps of error bars, black lines in a legend, and what `\spy` enlarges.
+- **`patterns` and `patterns.meta`** work, in a PDF export and in a saved SVG too.
+- **`\mathfrak` and `\mathscr`** work, which were up for votes here, and so does `\EuScript`.
+
+I drew the 5,665 examples again with 0.3.0 and 0.4.0: none that drew before stopped. Only the diagrams this can change are compiled again after the update.
+
 ## After that, one at a time
 
 | Feature | State | What it would do |
@@ -169,7 +185,7 @@ I drew 5,665 examples from the packages' own manuals with the old engine and the
 | Copy as PNG | idea | A command next to Copy as SVG, for the places where an SVG cannot be pasted. |
 | Syntax highlighting | idea | TeX highlighting for `tikz` blocks in Source mode, and in Live Preview while the cursor is inside the block. Today the code shows without any. |
 
-Also up for votes, though not on this list: more bundled packages, `\mathfrak` and `\mathscr`, and rendering every diagram in the vault at once. Labels in Chinese, Greek, Cyrillic and other scripts, which were on this list, came in 0.2.1, from RepentStar's [pull request #2](https://github.com/JackVinati/tikzjax-next/pull/2).
+Also up for votes, though not on this list: more bundled packages, and rendering every diagram in the vault at once. Labels in Chinese, Greek, Cyrillic and other scripts, which were on this list, came in 0.2.1, from RepentStar's [pull request #2](https://github.com/JackVinati/tikzjax-next/pull/2).
 
 ## What would you like?
 
